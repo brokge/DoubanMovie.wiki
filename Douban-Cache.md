@@ -1,4 +1,3 @@
-Welcome to the DoubanMovie wiki!
 ## 代码分析
 ----
 
